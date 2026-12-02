@@ -1,4 +1,5 @@
 
+
 # Входные данные...
 
 length = float (input("Введите длину: "))
@@ -13,3 +14,4 @@ square = length * width
 
 print (f"Периметр равен: {perimeter:.2f}")
 print (f"Площадь равна: {square:.2f}")
+

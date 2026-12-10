@@ -14,6 +14,8 @@ def is_even(number):
         return True
     else:
         return False
+print(is_even(32))  # True
+print(is_even(7))   # False
 
 
 def get_max(a, b):
